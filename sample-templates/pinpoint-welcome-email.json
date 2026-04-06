@@ -1,0 +1,14 @@
+{
+  "TemplateName": "WelcomeEmail",
+  "TemplateType": "EMAIL",
+  "TemplateDescription": "Welcome email sent to new customers after registration",
+  "TemplateContent": {
+    "Subject": "Welcome to {{Attributes.CompanyName}}, {{User.UserAttributes.FirstName}}!",
+    "TextPart": "Hi {{User.UserAttributes.FirstName}},\n\nWelcome to {{Attributes.CompanyName}}! We're thrilled to have you join us.\n\nYour account has been created with the email: {{User.UserAttributes.Email}}\n\nTo get started, visit your dashboard: {{Attributes.DashboardUrl}}\n\nIf you have any questions, our support team is here to help at {{Attributes.SupportEmail}}.\n\nBest regards,\nThe {{Attributes.CompanyName}} Team",
+    "HtmlPart": "<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><style>body{font-family:Arial,sans-serif;line-height:1.6;color:#333;margin:0;padding:0}a{color:#2196F3}.container{max-width:600px;margin:0 auto;padding:20px}.header{background:#4CAF50;color:white;padding:30px;text-align:center;border-radius:8px 8px 0 0}.content{padding:30px;background:#f9f9f9}.button{display:inline-block;padding:14px 28px;background:#4CAF50;color:white;text-decoration:none;border-radius:6px;margin:20px 0;font-weight:bold}.footer{padding:20px;text-align:center;font-size:12px;color:#999;border-top:1px solid #eee}</style></head><body><div class='container'><div class='header'><h1>Welcome to {{Attributes.CompanyName}}!</h1></div><div class='content'><p>Hi {{User.UserAttributes.FirstName}},</p><p>Welcome to {{Attributes.CompanyName}}! We're thrilled to have you join us.</p><p>Your account has been created with the email: <strong>{{User.UserAttributes.Email}}</strong></p><p style='text-align:center'><a href='{{Attributes.DashboardUrl}}' class='button'>Go to Your Dashboard</a></p><p>Here's what you can do next:</p><ul><li>Complete your profile</li><li>Explore our features</li><li>Connect with our community</li></ul><p>If you have any questions, reach out to us at <a href='mailto:{{Attributes.SupportEmail}}'>{{Attributes.SupportEmail}}</a>.</p></div><div class='footer'><p>Best regards,<br>The {{Attributes.CompanyName}} Team</p><p>{{Attributes.CompanyAddress}}</p></div></div></body></html>"
+  },
+  "Tags": {
+    "Project": "CustomerOnboarding",
+    "Channel": "Email"
+  }
+}
